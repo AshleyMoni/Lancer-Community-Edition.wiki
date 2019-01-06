@@ -12,7 +12,7 @@ Github comes with a whole host of features, like embedded issue trackers and pro
 
 Latex is a special language compared to what you may be used to (document formats like .docx files or google docs). The editors that come packaged with most operating systems are "What You See Is What You Get" editors: they show you a constantly updating look at what your document would look like if it were printed.
 
-Latex is a "What You See Is What You Mean" language: it directly describes the content, organizations and layouts that you want to impose on the document. These can them be rendered or 'compiled' into the final document: it's why there are over 150 little .tex files here that all combine into one single PDF! Each .tex file is its own little atom of semantic content (like a mech or a chapter), and the [final .tex file at the top](https://github.com/AshleyMoni/Lancer-Community-Edition/blob/master/LANCER%201.8%20-%20Community%20Edition.tex) puts it all together.
+Latex is a "What You See Is What You Mean" language: it directly describes the content, organizations and layouts that you want to impose on the document. These can then be rendered or 'compiled' into the final document: it's why there are over 150 little .tex files here that all combine into one single PDF! Each .tex file is its own little atom of semantic content (like a mech or a chapter), and the [final .tex file at the top](https://github.com/AshleyMoni/Lancer-Community-Edition/blob/master/LANCER%201.8%20-%20Community%20Edition.tex) puts it all together.
 
 **What do you need?** Grab [Atom](https://atom.io/). It's a pretty decent editor, and it directly integrates with github in a ton of really convenient ways.
 
