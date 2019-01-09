@@ -21,6 +21,8 @@ You'll also need to install a few things:
 * If you grab Miktex, you'll want to install the "latexmk" package from its internal package manager.
 * Then, grab the [Latex Atom package](https://atom.io/packages/latex).
 * You might as well also grab the [Latex highlighting Atom package](https://atom.io/packages/language-latex) too.
+* If you are running Linux, you may be missing the Arial font that LANCER uses. 
+  *  Install the `ttf-mscorefonts-installer` package on Ubuntu/Debian, or whatever is equivalent on your distro.
 
 ## I have the stuff. Now what?
 
